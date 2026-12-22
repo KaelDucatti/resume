@@ -68,9 +68,8 @@ Engenheiro de Dados com vivência em pipelines de alta volumetria, governança (
 
 ## Formação Acadêmica
 
-* **Tecnólogo em Análise e Desenvolvimento de Sistemas** | `02/2022 - 12/2026`\
+* **Tecnólogo em Análise e Desenvolvimento de Sistemas** | `02/2021 - 12/2026`\
   Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP) - São Paulo, SP\
-  *Status: Concluído*
 
 ---
 
